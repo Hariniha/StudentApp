@@ -75,7 +75,7 @@ export const SignupForm = ({ onSwitchToLogin, onMockSignup }) => {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 className="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-transparent transition-all"
-                placeholder="Enter your email"
+                placeholder="Enter your email [test@gmail.com]"
                 required
               />
             </div>
@@ -93,7 +93,7 @@ export const SignupForm = ({ onSwitchToLogin, onMockSignup }) => {
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 className="w-full pl-10 pr-12 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-transparent transition-all"
-                placeholder="Create a password"
+                placeholder="Create a password [password123]"
                 required
               />
               <button
@@ -118,7 +118,7 @@ export const SignupForm = ({ onSwitchToLogin, onMockSignup }) => {
                 value={confirmPassword}
                 onChange={(e) => setConfirmPassword(e.target.value)}
                 className="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-transparent transition-all"
-                placeholder="Confirm your password"
+                placeholder="Confirm your password  "
                 required
               />
             </div>

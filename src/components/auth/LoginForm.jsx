@@ -44,7 +44,7 @@ export const LoginForm = ({ onSwitchToSignup, onMockLogin }) => {
         <form onSubmit={handleSubmit} className="space-y-6">
           <div>
             <label htmlFor="email" className="block text-sm font-medium text-gray-700 mb-2">
-              Email Address
+              Email Address 
             </label>
             <div className="relative">
               <Mail className="w-5 h-5 text-gray-400 absolute left-3 top-1/2 transform -translate-y-1/2" />
@@ -54,7 +54,7 @@ export const LoginForm = ({ onSwitchToSignup, onMockLogin }) => {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 className="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all"
-                placeholder="Enter your email"
+                placeholder="Enter your email[test@example.com]"
                 required
               />
             </div>
@@ -72,7 +72,7 @@ export const LoginForm = ({ onSwitchToSignup, onMockLogin }) => {
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 className="w-full pl-10 pr-12 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all"
-                placeholder="Enter your password"
+                placeholder="Enter your password [password123]"
                 required
               />
               <button
